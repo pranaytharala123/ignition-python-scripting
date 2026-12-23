@@ -1,0 +1,4 @@
+Scenario,Input,Expected,Result
+Normal alarm,Alarm active then cleared,Count and duration recorded,Pass
+Bad quality,Quality = Bad,Record ignored,Pass
+Repeated alarm,Same alarm twice,Pareto count = 2,Pass

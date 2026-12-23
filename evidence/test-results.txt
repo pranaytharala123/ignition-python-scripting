@@ -1,0 +1,6 @@
+test_pareto_and_bad_quality (test_alarm_analytics.Tests.test_pareto_and_bad_quality) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
